@@ -16,7 +16,7 @@ module tt_um_deco7seg (
     input  wire       rst_n     // reset_n - low to reset
 );
     reg[6:0] seg;  //valor del segmento (tamaño de indices) vamos del 0 al 6
-    always @(*) case (ui_in[3:0])
+    always @(*)
         begin
             case (ui_in[3:0])
                 4'd0: seg=7'b0111111; 
